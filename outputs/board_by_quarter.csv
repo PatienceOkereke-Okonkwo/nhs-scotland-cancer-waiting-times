@@ -1,0 +1,897 @@
+Standard,Board,Quarter,Eligible,WithinTarget,PctWithinTarget,MetTarget
+31-day,Ayrshire and Arran,2018Q1,429,416,97.0,True
+31-day,Ayrshire and Arran,2018Q2,432,427,98.8,True
+31-day,Ayrshire and Arran,2018Q3,406,390,96.1,True
+31-day,Ayrshire and Arran,2018Q4,436,422,96.8,True
+31-day,Ayrshire and Arran,2019Q1,428,416,97.2,True
+31-day,Ayrshire and Arran,2019Q2,424,413,97.4,True
+31-day,Ayrshire and Arran,2019Q3,395,383,97.0,True
+31-day,Ayrshire and Arran,2019Q4,448,430,96.0,True
+31-day,Ayrshire and Arran,2020Q1,412,391,94.9,False
+31-day,Ayrshire and Arran,2020Q2,417,401,96.2,True
+31-day,Ayrshire and Arran,2020Q3,401,379,94.5,False
+31-day,Ayrshire and Arran,2020Q4,401,374,93.3,False
+31-day,Ayrshire and Arran,2021Q1,413,405,98.1,True
+31-day,Ayrshire and Arran,2021Q2,427,413,96.7,True
+31-day,Ayrshire and Arran,2021Q3,435,417,95.9,True
+31-day,Ayrshire and Arran,2021Q4,411,390,94.9,False
+31-day,Ayrshire and Arran,2022Q1,400,392,98.0,True
+31-day,Ayrshire and Arran,2022Q2,435,411,94.5,False
+31-day,Ayrshire and Arran,2022Q3,411,393,95.6,True
+31-day,Ayrshire and Arran,2022Q4,416,394,94.7,False
+31-day,Ayrshire and Arran,2023Q1,408,381,93.4,False
+31-day,Ayrshire and Arran,2023Q2,421,396,94.1,False
+31-day,Ayrshire and Arran,2023Q3,448,436,97.3,True
+31-day,Ayrshire and Arran,2023Q4,401,374,93.3,False
+31-day,Ayrshire and Arran,2024Q1,429,410,95.6,True
+31-day,Ayrshire and Arran,2024Q2,427,399,93.4,False
+31-day,Ayrshire and Arran,2024Q3,434,414,95.4,True
+31-day,Ayrshire and Arran,2024Q4,458,442,96.5,True
+31-day,Ayrshire and Arran,2025Q1,428,398,93.0,False
+31-day,Ayrshire and Arran,2025Q2,419,402,95.9,True
+31-day,Ayrshire and Arran,2025Q3,406,389,95.8,True
+31-day,Ayrshire and Arran,2025Q4,374,353,94.4,False
+31-day,Borders,2018Q1,133,126,94.7,False
+31-day,Borders,2018Q2,112,110,98.2,True
+31-day,Borders,2018Q3,146,134,91.8,False
+31-day,Borders,2018Q4,152,142,93.4,False
+31-day,Borders,2019Q1,137,134,97.8,True
+31-day,Borders,2019Q2,129,123,95.3,True
+31-day,Borders,2019Q3,110,109,99.1,True
+31-day,Borders,2019Q4,136,127,93.4,False
+31-day,Borders,2020Q1,123,121,98.4,True
+31-day,Borders,2020Q2,131,127,96.9,True
+31-day,Borders,2020Q3,130,120,92.3,False
+31-day,Borders,2020Q4,130,119,91.5,False
+31-day,Borders,2021Q1,128,123,96.1,True
+31-day,Borders,2021Q2,136,125,91.9,False
+31-day,Borders,2021Q3,125,117,93.6,False
+31-day,Borders,2021Q4,131,127,96.9,True
+31-day,Borders,2022Q1,124,114,91.9,False
+31-day,Borders,2022Q2,123,122,99.2,True
+31-day,Borders,2022Q3,152,137,90.1,False
+31-day,Borders,2022Q4,112,105,93.8,False
+31-day,Borders,2023Q1,118,112,94.9,False
+31-day,Borders,2023Q2,145,139,95.9,True
+31-day,Borders,2023Q3,135,125,92.6,False
+31-day,Borders,2023Q4,129,122,94.6,False
+31-day,Borders,2024Q1,127,121,95.3,True
+31-day,Borders,2024Q2,156,147,94.2,False
+31-day,Borders,2024Q3,143,134,93.7,False
+31-day,Borders,2024Q4,132,128,97.0,True
+31-day,Borders,2025Q1,139,132,95.0,True
+31-day,Borders,2025Q2,117,113,96.6,True
+31-day,Borders,2025Q3,145,141,97.2,True
+31-day,Borders,2025Q4,132,123,93.2,False
+31-day,Dumfries and Galloway,2018Q1,169,164,97.0,True
+31-day,Dumfries and Galloway,2018Q2,179,172,96.1,True
+31-day,Dumfries and Galloway,2018Q3,182,175,96.2,True
+31-day,Dumfries and Galloway,2018Q4,176,172,97.7,True
+31-day,Dumfries and Galloway,2019Q1,189,179,94.7,False
+31-day,Dumfries and Galloway,2019Q2,204,197,96.6,True
+31-day,Dumfries and Galloway,2019Q3,177,168,94.9,False
+31-day,Dumfries and Galloway,2019Q4,190,177,93.2,False
+31-day,Dumfries and Galloway,2020Q1,189,182,96.3,True
+31-day,Dumfries and Galloway,2020Q2,169,156,92.3,False
+31-day,Dumfries and Galloway,2020Q3,154,145,94.2,False
+31-day,Dumfries and Galloway,2020Q4,172,164,95.3,True
+31-day,Dumfries and Galloway,2021Q1,154,144,93.5,False
+31-day,Dumfries and Galloway,2021Q2,162,150,92.6,False
+31-day,Dumfries and Galloway,2021Q3,173,159,91.9,False
+31-day,Dumfries and Galloway,2021Q4,178,169,94.9,False
+31-day,Dumfries and Galloway,2022Q1,186,182,97.8,True
+31-day,Dumfries and Galloway,2022Q2,177,162,91.5,False
+31-day,Dumfries and Galloway,2022Q3,158,154,97.5,True
+31-day,Dumfries and Galloway,2022Q4,223,209,93.7,False
+31-day,Dumfries and Galloway,2023Q1,154,144,93.5,False
+31-day,Dumfries and Galloway,2023Q2,167,157,94.0,False
+31-day,Dumfries and Galloway,2023Q3,165,155,93.9,False
+31-day,Dumfries and Galloway,2023Q4,167,156,93.4,False
+31-day,Dumfries and Galloway,2024Q1,165,155,93.9,False
+31-day,Dumfries and Galloway,2024Q2,203,187,92.1,False
+31-day,Dumfries and Galloway,2024Q3,178,166,93.3,False
+31-day,Dumfries and Galloway,2024Q4,190,185,97.4,True
+31-day,Dumfries and Galloway,2025Q1,169,162,95.9,True
+31-day,Dumfries and Galloway,2025Q2,176,168,95.5,True
+31-day,Dumfries and Galloway,2025Q3,182,176,96.7,True
+31-day,Dumfries and Galloway,2025Q4,195,185,94.9,False
+31-day,Fife,2018Q1,450,431,95.8,True
+31-day,Fife,2018Q2,389,376,96.7,True
+31-day,Fife,2018Q3,419,391,93.3,False
+31-day,Fife,2018Q4,432,422,97.7,True
+31-day,Fife,2019Q1,394,379,96.2,True
+31-day,Fife,2019Q2,399,387,97.0,True
+31-day,Fife,2019Q3,413,401,97.1,True
+31-day,Fife,2019Q4,394,380,96.4,True
+31-day,Fife,2020Q1,386,373,96.6,True
+31-day,Fife,2020Q2,409,382,93.4,False
+31-day,Fife,2020Q3,399,372,93.2,False
+31-day,Fife,2020Q4,430,407,94.7,False
+31-day,Fife,2021Q1,430,409,95.1,True
+31-day,Fife,2021Q2,389,382,98.2,True
+31-day,Fife,2021Q3,433,410,94.7,False
+31-day,Fife,2021Q4,445,428,96.2,True
+31-day,Fife,2022Q1,388,350,90.2,False
+31-day,Fife,2022Q2,381,359,94.2,False
+31-day,Fife,2022Q3,434,407,93.8,False
+31-day,Fife,2022Q4,416,387,93.0,False
+31-day,Fife,2023Q1,445,423,95.1,True
+31-day,Fife,2023Q2,408,388,95.1,True
+31-day,Fife,2023Q3,437,412,94.3,False
+31-day,Fife,2023Q4,461,412,89.4,False
+31-day,Fife,2024Q1,410,390,95.1,True
+31-day,Fife,2024Q2,398,378,95.0,True
+31-day,Fife,2024Q3,381,365,95.8,True
+31-day,Fife,2024Q4,422,391,92.7,False
+31-day,Fife,2025Q1,419,403,96.2,True
+31-day,Fife,2025Q2,410,394,96.1,True
+31-day,Fife,2025Q3,396,382,96.5,True
+31-day,Fife,2025Q4,429,406,94.6,False
+31-day,Forth Valley,2018Q1,335,331,98.8,True
+31-day,Forth Valley,2018Q2,323,307,95.0,True
+31-day,Forth Valley,2018Q3,327,310,94.8,False
+31-day,Forth Valley,2018Q4,358,349,97.5,True
+31-day,Forth Valley,2019Q1,358,343,95.8,True
+31-day,Forth Valley,2019Q2,364,347,95.3,True
+31-day,Forth Valley,2019Q3,322,311,96.6,True
+31-day,Forth Valley,2019Q4,346,338,97.7,True
+31-day,Forth Valley,2020Q1,341,321,94.1,False
+31-day,Forth Valley,2020Q2,311,289,92.9,False
+31-day,Forth Valley,2020Q3,329,305,92.7,False
+31-day,Forth Valley,2020Q4,331,313,94.6,False
+31-day,Forth Valley,2021Q1,371,353,95.1,True
+31-day,Forth Valley,2021Q2,328,322,98.2,True
+31-day,Forth Valley,2021Q3,329,305,92.7,False
+31-day,Forth Valley,2021Q4,365,343,94.0,False
+31-day,Forth Valley,2022Q1,340,316,92.9,False
+31-day,Forth Valley,2022Q2,346,323,93.4,False
+31-day,Forth Valley,2022Q3,324,304,93.8,False
+31-day,Forth Valley,2022Q4,321,310,96.6,True
+31-day,Forth Valley,2023Q1,338,316,93.5,False
+31-day,Forth Valley,2023Q2,355,333,93.8,False
+31-day,Forth Valley,2023Q3,321,306,95.3,True
+31-day,Forth Valley,2023Q4,339,312,92.0,False
+31-day,Forth Valley,2024Q1,350,328,93.7,False
+31-day,Forth Valley,2024Q2,353,336,95.2,True
+31-day,Forth Valley,2024Q3,344,324,94.2,False
+31-day,Forth Valley,2024Q4,342,322,94.2,False
+31-day,Forth Valley,2025Q1,331,309,93.4,False
+31-day,Forth Valley,2025Q2,343,332,96.8,True
+31-day,Forth Valley,2025Q3,350,334,95.4,True
+31-day,Forth Valley,2025Q4,352,332,94.3,False
+31-day,Grampian,2018Q1,649,618,95.2,True
+31-day,Grampian,2018Q2,622,596,95.8,True
+31-day,Grampian,2018Q3,596,585,98.2,True
+31-day,Grampian,2018Q4,623,612,98.2,True
+31-day,Grampian,2019Q1,620,601,96.9,True
+31-day,Grampian,2019Q2,596,580,97.3,True
+31-day,Grampian,2019Q3,601,566,94.2,False
+31-day,Grampian,2019Q4,645,616,95.5,True
+31-day,Grampian,2020Q1,580,552,95.2,True
+31-day,Grampian,2020Q2,595,581,97.6,True
+31-day,Grampian,2020Q3,636,608,95.6,True
+31-day,Grampian,2020Q4,564,549,97.3,True
+31-day,Grampian,2021Q1,640,601,93.9,False
+31-day,Grampian,2021Q2,602,581,96.5,True
+31-day,Grampian,2021Q3,579,541,93.4,False
+31-day,Grampian,2021Q4,596,564,94.6,False
+31-day,Grampian,2022Q1,589,554,94.1,False
+31-day,Grampian,2022Q2,622,596,95.8,True
+31-day,Grampian,2022Q3,635,600,94.5,False
+31-day,Grampian,2022Q4,592,568,95.9,True
+31-day,Grampian,2023Q1,598,580,97.0,True
+31-day,Grampian,2023Q2,628,572,91.1,False
+31-day,Grampian,2023Q3,622,569,91.5,False
+31-day,Grampian,2023Q4,604,583,96.5,True
+31-day,Grampian,2024Q1,597,570,95.5,True
+31-day,Grampian,2024Q2,583,561,96.2,True
+31-day,Grampian,2024Q3,561,532,94.8,False
+31-day,Grampian,2024Q4,610,575,94.3,False
+31-day,Grampian,2025Q1,618,585,94.7,False
+31-day,Grampian,2025Q2,595,569,95.6,True
+31-day,Grampian,2025Q3,612,589,96.2,True
+31-day,Grampian,2025Q4,581,555,95.5,True
+31-day,Greater Glasgow and Clyde,2018Q1,1224,1189,97.1,True
+31-day,Greater Glasgow and Clyde,2018Q2,1177,1162,98.7,True
+31-day,Greater Glasgow and Clyde,2018Q3,1165,1148,98.5,True
+31-day,Greater Glasgow and Clyde,2018Q4,1200,1179,98.2,True
+31-day,Greater Glasgow and Clyde,2019Q1,1257,1175,93.5,False
+31-day,Greater Glasgow and Clyde,2019Q2,1208,1177,97.4,True
+31-day,Greater Glasgow and Clyde,2019Q3,1146,1091,95.2,True
+31-day,Greater Glasgow and Clyde,2019Q4,1218,1158,95.1,True
+31-day,Greater Glasgow and Clyde,2020Q1,1187,1159,97.6,True
+31-day,Greater Glasgow and Clyde,2020Q2,1238,1172,94.7,False
+31-day,Greater Glasgow and Clyde,2020Q3,1192,1117,93.7,False
+31-day,Greater Glasgow and Clyde,2020Q4,1217,1160,95.3,True
+31-day,Greater Glasgow and Clyde,2021Q1,1219,1144,93.8,False
+31-day,Greater Glasgow and Clyde,2021Q2,1210,1147,94.8,False
+31-day,Greater Glasgow and Clyde,2021Q3,1188,1119,94.2,False
+31-day,Greater Glasgow and Clyde,2021Q4,1195,1129,94.5,False
+31-day,Greater Glasgow and Clyde,2022Q1,1172,1122,95.7,True
+31-day,Greater Glasgow and Clyde,2022Q2,1227,1149,93.6,False
+31-day,Greater Glasgow and Clyde,2022Q3,1234,1185,96.0,True
+31-day,Greater Glasgow and Clyde,2022Q4,1222,1157,94.7,False
+31-day,Greater Glasgow and Clyde,2023Q1,1322,1278,96.7,True
+31-day,Greater Glasgow and Clyde,2023Q2,1294,1245,96.2,True
+31-day,Greater Glasgow and Clyde,2023Q3,1187,1126,94.9,False
+31-day,Greater Glasgow and Clyde,2023Q4,1199,1122,93.6,False
+31-day,Greater Glasgow and Clyde,2024Q1,1199,1186,98.9,True
+31-day,Greater Glasgow and Clyde,2024Q2,1194,1134,95.0,True
+31-day,Greater Glasgow and Clyde,2024Q3,1189,1133,95.3,True
+31-day,Greater Glasgow and Clyde,2024Q4,1146,1059,92.4,False
+31-day,Greater Glasgow and Clyde,2025Q1,1175,1102,93.8,False
+31-day,Greater Glasgow and Clyde,2025Q2,1233,1187,96.3,True
+31-day,Greater Glasgow and Clyde,2025Q3,1276,1242,97.3,True
+31-day,Greater Glasgow and Clyde,2025Q4,1198,1139,95.1,True
+31-day,Highland,2018Q1,353,336,95.2,True
+31-day,Highland,2018Q2,322,320,99.4,True
+31-day,Highland,2018Q3,392,378,96.4,True
+31-day,Highland,2018Q4,343,328,95.6,True
+31-day,Highland,2019Q1,376,368,97.9,True
+31-day,Highland,2019Q2,367,351,95.6,True
+31-day,Highland,2019Q3,324,309,95.4,True
+31-day,Highland,2019Q4,338,326,96.4,True
+31-day,Highland,2020Q1,336,323,96.1,True
+31-day,Highland,2020Q2,385,367,95.3,True
+31-day,Highland,2020Q3,342,323,94.4,False
+31-day,Highland,2020Q4,358,330,92.2,False
+31-day,Highland,2021Q1,306,284,92.8,False
+31-day,Highland,2021Q2,357,339,95.0,True
+31-day,Highland,2021Q3,354,338,95.5,True
+31-day,Highland,2021Q4,353,340,96.3,True
+31-day,Highland,2022Q1,360,345,95.8,True
+31-day,Highland,2022Q2,382,358,93.7,False
+31-day,Highland,2022Q3,326,318,97.5,True
+31-day,Highland,2022Q4,356,323,90.7,False
+31-day,Highland,2023Q1,351,326,92.9,False
+31-day,Highland,2023Q2,341,322,94.4,False
+31-day,Highland,2023Q3,333,315,94.6,False
+31-day,Highland,2023Q4,383,368,96.1,True
+31-day,Highland,2024Q1,370,356,96.2,True
+31-day,Highland,2024Q2,331,305,92.1,False
+31-day,Highland,2024Q3,326,310,95.1,True
+31-day,Highland,2024Q4,345,331,95.9,True
+31-day,Highland,2025Q1,354,341,96.3,True
+31-day,Highland,2025Q2,352,334,94.9,False
+31-day,Highland,2025Q3,362,349,96.4,True
+31-day,Highland,2025Q4,344,324,94.2,False
+31-day,Lanarkshire,2018Q1,674,646,95.8,True
+31-day,Lanarkshire,2018Q2,729,721,98.9,True
+31-day,Lanarkshire,2018Q3,759,734,96.7,True
+31-day,Lanarkshire,2018Q4,677,653,96.5,True
+31-day,Lanarkshire,2019Q1,730,713,97.7,True
+31-day,Lanarkshire,2019Q2,727,689,94.8,False
+31-day,Lanarkshire,2019Q3,735,713,97.0,True
+31-day,Lanarkshire,2019Q4,702,662,94.3,False
+31-day,Lanarkshire,2020Q1,675,659,97.6,True
+31-day,Lanarkshire,2020Q2,719,673,93.6,False
+31-day,Lanarkshire,2020Q3,799,771,96.5,True
+31-day,Lanarkshire,2020Q4,739,685,92.7,False
+31-day,Lanarkshire,2021Q1,711,653,91.8,False
+31-day,Lanarkshire,2021Q2,705,654,92.8,False
+31-day,Lanarkshire,2021Q3,757,707,93.4,False
+31-day,Lanarkshire,2021Q4,741,697,94.1,False
+31-day,Lanarkshire,2022Q1,728,670,92.0,False
+31-day,Lanarkshire,2022Q2,713,674,94.5,False
+31-day,Lanarkshire,2022Q3,722,662,91.7,False
+31-day,Lanarkshire,2022Q4,730,679,93.0,False
+31-day,Lanarkshire,2023Q1,710,660,93.0,False
+31-day,Lanarkshire,2023Q2,698,653,93.6,False
+31-day,Lanarkshire,2023Q3,719,682,94.9,False
+31-day,Lanarkshire,2023Q4,713,697,97.8,True
+31-day,Lanarkshire,2024Q1,759,725,95.5,True
+31-day,Lanarkshire,2024Q2,728,689,94.6,False
+31-day,Lanarkshire,2024Q3,724,673,93.0,False
+31-day,Lanarkshire,2024Q4,731,693,94.8,False
+31-day,Lanarkshire,2025Q1,698,667,95.6,True
+31-day,Lanarkshire,2025Q2,703,663,94.3,False
+31-day,Lanarkshire,2025Q3,718,676,94.2,False
+31-day,Lanarkshire,2025Q4,704,666,94.6,False
+31-day,Lothian,2018Q1,941,900,95.6,True
+31-day,Lothian,2018Q2,933,893,95.7,True
+31-day,Lothian,2018Q3,985,950,96.4,True
+31-day,Lothian,2018Q4,958,948,99.0,True
+31-day,Lothian,2019Q1,921,873,94.8,False
+31-day,Lothian,2019Q2,963,929,96.5,True
+31-day,Lothian,2019Q3,973,952,97.8,True
+31-day,Lothian,2019Q4,898,889,99.0,True
+31-day,Lothian,2020Q1,977,952,97.4,True
+31-day,Lothian,2020Q2,1004,946,94.2,False
+31-day,Lothian,2020Q3,1000,931,93.1,False
+31-day,Lothian,2020Q4,944,913,96.7,True
+31-day,Lothian,2021Q1,998,957,95.9,True
+31-day,Lothian,2021Q2,989,929,93.9,False
+31-day,Lothian,2021Q3,955,902,94.5,False
+31-day,Lothian,2021Q4,985,951,96.5,True
+31-day,Lothian,2022Q1,933,906,97.1,True
+31-day,Lothian,2022Q2,998,946,94.8,False
+31-day,Lothian,2022Q3,953,908,95.3,True
+31-day,Lothian,2022Q4,942,877,93.1,False
+31-day,Lothian,2023Q1,1009,967,95.8,True
+31-day,Lothian,2023Q2,1028,976,94.9,False
+31-day,Lothian,2023Q3,958,926,96.7,True
+31-day,Lothian,2023Q4,986,941,95.4,True
+31-day,Lothian,2024Q1,930,890,95.7,True
+31-day,Lothian,2024Q2,942,892,94.7,False
+31-day,Lothian,2024Q3,977,882,90.3,False
+31-day,Lothian,2024Q4,937,877,93.6,False
+31-day,Lothian,2025Q1,944,881,93.3,False
+31-day,Lothian,2025Q2,922,864,93.7,False
+31-day,Lothian,2025Q3,961,895,93.1,False
+31-day,Lothian,2025Q4,1037,980,94.5,False
+31-day,Orkney,2018Q1,22,22,100.0,True
+31-day,Orkney,2018Q2,22,22,100.0,True
+31-day,Orkney,2018Q3,27,27,100.0,True
+31-day,Orkney,2018Q4,19,19,100.0,True
+31-day,Orkney,2019Q1,31,31,100.0,True
+31-day,Orkney,2019Q2,24,24,100.0,True
+31-day,Orkney,2019Q3,21,21,100.0,True
+31-day,Orkney,2019Q4,22,22,100.0,True
+31-day,Orkney,2020Q1,32,32,100.0,True
+31-day,Orkney,2020Q2,27,27,100.0,True
+31-day,Orkney,2020Q3,19,19,100.0,True
+31-day,Orkney,2020Q4,19,19,100.0,True
+31-day,Orkney,2021Q1,21,21,100.0,True
+31-day,Orkney,2021Q2,20,20,100.0,True
+31-day,Orkney,2021Q3,25,25,100.0,True
+31-day,Orkney,2021Q4,23,23,100.0,True
+31-day,Orkney,2022Q1,28,28,100.0,True
+31-day,Orkney,2022Q2,24,24,100.0,True
+31-day,Orkney,2022Q3,25,25,100.0,True
+31-day,Orkney,2022Q4,23,23,100.0,True
+31-day,Orkney,2023Q1,28,28,100.0,True
+31-day,Orkney,2023Q2,22,22,100.0,True
+31-day,Orkney,2023Q3,29,29,100.0,True
+31-day,Orkney,2023Q4,28,28,100.0,True
+31-day,Orkney,2024Q1,31,31,100.0,True
+31-day,Orkney,2024Q2,29,29,100.0,True
+31-day,Orkney,2024Q3,33,33,100.0,True
+31-day,Orkney,2024Q4,23,23,100.0,True
+31-day,Orkney,2025Q1,20,20,100.0,True
+31-day,Orkney,2025Q2,23,23,100.0,True
+31-day,Orkney,2025Q3,17,17,100.0,True
+31-day,Orkney,2025Q4,24,24,100.0,True
+31-day,Shetland,2018Q1,24,24,100.0,True
+31-day,Shetland,2018Q2,22,22,100.0,True
+31-day,Shetland,2018Q3,24,24,100.0,True
+31-day,Shetland,2018Q4,30,30,100.0,True
+31-day,Shetland,2019Q1,29,29,100.0,True
+31-day,Shetland,2019Q2,25,25,100.0,True
+31-day,Shetland,2019Q3,22,22,100.0,True
+31-day,Shetland,2019Q4,18,18,100.0,True
+31-day,Shetland,2020Q1,27,27,100.0,True
+31-day,Shetland,2020Q2,22,22,100.0,True
+31-day,Shetland,2020Q3,14,14,100.0,True
+31-day,Shetland,2020Q4,25,25,100.0,True
+31-day,Shetland,2021Q1,30,30,100.0,True
+31-day,Shetland,2021Q2,18,18,100.0,True
+31-day,Shetland,2021Q3,21,21,100.0,True
+31-day,Shetland,2021Q4,18,18,100.0,True
+31-day,Shetland,2022Q1,26,26,100.0,True
+31-day,Shetland,2022Q2,28,28,100.0,True
+31-day,Shetland,2022Q3,26,26,100.0,True
+31-day,Shetland,2022Q4,34,34,100.0,True
+31-day,Shetland,2023Q1,22,22,100.0,True
+31-day,Shetland,2023Q2,24,24,100.0,True
+31-day,Shetland,2023Q3,21,21,100.0,True
+31-day,Shetland,2023Q4,26,26,100.0,True
+31-day,Shetland,2024Q1,27,27,100.0,True
+31-day,Shetland,2024Q2,37,37,100.0,True
+31-day,Shetland,2024Q3,28,28,100.0,True
+31-day,Shetland,2024Q4,25,25,100.0,True
+31-day,Shetland,2025Q1,20,20,100.0,True
+31-day,Shetland,2025Q2,27,27,100.0,True
+31-day,Shetland,2025Q3,20,20,100.0,True
+31-day,Shetland,2025Q4,27,26,96.3,True
+31-day,Tayside,2018Q1,476,454,95.4,True
+31-day,Tayside,2018Q2,488,473,96.9,True
+31-day,Tayside,2018Q3,479,458,95.6,True
+31-day,Tayside,2018Q4,500,481,96.2,True
+31-day,Tayside,2019Q1,418,400,95.7,True
+31-day,Tayside,2019Q2,494,482,97.6,True
+31-day,Tayside,2019Q3,523,496,94.8,False
+31-day,Tayside,2019Q4,447,427,95.5,True
+31-day,Tayside,2020Q1,487,474,97.3,True
+31-day,Tayside,2020Q2,436,410,94.0,False
+31-day,Tayside,2020Q3,521,475,91.2,False
+31-day,Tayside,2020Q4,448,429,95.8,True
+31-day,Tayside,2021Q1,488,464,95.1,True
+31-day,Tayside,2021Q2,439,427,97.3,True
+31-day,Tayside,2021Q3,492,470,95.5,True
+31-day,Tayside,2021Q4,468,443,94.7,False
+31-day,Tayside,2022Q1,462,421,91.1,False
+31-day,Tayside,2022Q2,439,406,92.5,False
+31-day,Tayside,2022Q3,468,445,95.1,True
+31-day,Tayside,2022Q4,477,459,96.2,True
+31-day,Tayside,2023Q1,496,473,95.4,True
+31-day,Tayside,2023Q2,504,471,93.5,False
+31-day,Tayside,2023Q3,490,459,93.7,False
+31-day,Tayside,2023Q4,495,470,94.9,False
+31-day,Tayside,2024Q1,489,471,96.3,True
+31-day,Tayside,2024Q2,441,423,95.9,True
+31-day,Tayside,2024Q3,539,503,93.3,False
+31-day,Tayside,2024Q4,514,477,92.8,False
+31-day,Tayside,2025Q1,497,485,97.6,True
+31-day,Tayside,2025Q2,498,469,94.2,False
+31-day,Tayside,2025Q3,470,445,94.7,False
+31-day,Tayside,2025Q4,486,464,95.5,True
+31-day,Western Isles,2018Q1,46,46,100.0,True
+31-day,Western Isles,2018Q2,29,29,100.0,True
+31-day,Western Isles,2018Q3,38,38,100.0,True
+31-day,Western Isles,2018Q4,35,35,100.0,True
+31-day,Western Isles,2019Q1,40,40,100.0,True
+31-day,Western Isles,2019Q2,28,28,100.0,True
+31-day,Western Isles,2019Q3,34,34,100.0,True
+31-day,Western Isles,2019Q4,41,41,100.0,True
+31-day,Western Isles,2020Q1,43,42,97.7,True
+31-day,Western Isles,2020Q2,32,32,100.0,True
+31-day,Western Isles,2020Q3,40,39,97.5,True
+31-day,Western Isles,2020Q4,36,36,100.0,True
+31-day,Western Isles,2021Q1,35,35,100.0,True
+31-day,Western Isles,2021Q2,34,34,100.0,True
+31-day,Western Isles,2021Q3,33,33,100.0,True
+31-day,Western Isles,2021Q4,37,37,100.0,True
+31-day,Western Isles,2022Q1,38,37,97.4,True
+31-day,Western Isles,2022Q2,37,36,97.3,True
+31-day,Western Isles,2022Q3,28,27,96.4,True
+31-day,Western Isles,2022Q4,41,40,97.6,True
+31-day,Western Isles,2023Q1,48,48,100.0,True
+31-day,Western Isles,2023Q2,36,35,97.2,True
+31-day,Western Isles,2023Q3,33,33,100.0,True
+31-day,Western Isles,2023Q4,45,45,100.0,True
+31-day,Western Isles,2024Q1,41,41,100.0,True
+31-day,Western Isles,2024Q2,38,38,100.0,True
+31-day,Western Isles,2024Q3,36,36,100.0,True
+31-day,Western Isles,2024Q4,39,39,100.0,True
+31-day,Western Isles,2025Q1,37,35,94.6,False
+31-day,Western Isles,2025Q2,30,30,100.0,True
+31-day,Western Isles,2025Q3,29,29,100.0,True
+31-day,Western Isles,2025Q4,40,40,100.0,True
+62-day,Ayrshire and Arran,2018Q1,295,254,86.1,False
+62-day,Ayrshire and Arran,2018Q2,303,270,89.1,False
+62-day,Ayrshire and Arran,2018Q3,294,249,84.7,False
+62-day,Ayrshire and Arran,2018Q4,304,265,87.2,False
+62-day,Ayrshire and Arran,2019Q1,282,252,89.4,False
+62-day,Ayrshire and Arran,2019Q2,294,261,88.8,False
+62-day,Ayrshire and Arran,2019Q3,274,234,85.4,False
+62-day,Ayrshire and Arran,2019Q4,323,285,88.2,False
+62-day,Ayrshire and Arran,2020Q1,278,233,83.8,False
+62-day,Ayrshire and Arran,2020Q2,279,227,81.4,False
+62-day,Ayrshire and Arran,2020Q3,277,220,79.4,False
+62-day,Ayrshire and Arran,2020Q4,279,223,79.9,False
+62-day,Ayrshire and Arran,2021Q1,269,221,82.2,False
+62-day,Ayrshire and Arran,2021Q2,297,237,79.8,False
+62-day,Ayrshire and Arran,2021Q3,296,232,78.4,False
+62-day,Ayrshire and Arran,2021Q4,288,223,77.4,False
+62-day,Ayrshire and Arran,2022Q1,291,237,81.4,False
+62-day,Ayrshire and Arran,2022Q2,307,244,79.5,False
+62-day,Ayrshire and Arran,2022Q3,301,231,76.7,False
+62-day,Ayrshire and Arran,2022Q4,280,222,79.3,False
+62-day,Ayrshire and Arran,2023Q1,279,215,77.1,False
+62-day,Ayrshire and Arran,2023Q2,289,222,76.8,False
+62-day,Ayrshire and Arran,2023Q3,317,258,81.4,False
+62-day,Ayrshire and Arran,2023Q4,267,203,76.0,False
+62-day,Ayrshire and Arran,2024Q1,294,235,79.9,False
+62-day,Ayrshire and Arran,2024Q2,283,214,75.6,False
+62-day,Ayrshire and Arran,2024Q3,285,219,76.8,False
+62-day,Ayrshire and Arran,2024Q4,317,247,77.9,False
+62-day,Ayrshire and Arran,2025Q1,290,227,78.3,False
+62-day,Ayrshire and Arran,2025Q2,296,233,78.7,False
+62-day,Ayrshire and Arran,2025Q3,271,206,76.0,False
+62-day,Ayrshire and Arran,2025Q4,254,189,74.4,False
+62-day,Borders,2018Q1,84,74,88.1,False
+62-day,Borders,2018Q2,74,63,85.1,False
+62-day,Borders,2018Q3,99,80,80.8,False
+62-day,Borders,2018Q4,103,88,85.4,False
+62-day,Borders,2019Q1,92,79,85.9,False
+62-day,Borders,2019Q2,81,72,88.9,False
+62-day,Borders,2019Q3,74,65,87.8,False
+62-day,Borders,2019Q4,91,78,85.7,False
+62-day,Borders,2020Q1,85,75,88.2,False
+62-day,Borders,2020Q2,87,72,82.8,False
+62-day,Borders,2020Q3,89,69,77.5,False
+62-day,Borders,2020Q4,85,64,75.3,False
+62-day,Borders,2021Q1,85,71,83.5,False
+62-day,Borders,2021Q2,92,72,78.3,False
+62-day,Borders,2021Q3,83,66,79.5,False
+62-day,Borders,2021Q4,90,72,80.0,False
+62-day,Borders,2022Q1,78,58,74.4,False
+62-day,Borders,2022Q2,84,67,79.8,False
+62-day,Borders,2022Q3,103,77,74.8,False
+62-day,Borders,2022Q4,71,55,77.5,False
+62-day,Borders,2023Q1,79,63,79.7,False
+62-day,Borders,2023Q2,97,79,81.4,False
+62-day,Borders,2023Q3,85,64,75.3,False
+62-day,Borders,2023Q4,83,67,80.7,False
+62-day,Borders,2024Q1,82,63,76.8,False
+62-day,Borders,2024Q2,103,79,76.7,False
+62-day,Borders,2024Q3,99,79,79.8,False
+62-day,Borders,2024Q4,89,70,78.7,False
+62-day,Borders,2025Q1,90,68,75.6,False
+62-day,Borders,2025Q2,80,61,76.2,False
+62-day,Borders,2025Q3,93,75,80.6,False
+62-day,Borders,2025Q4,86,67,77.9,False
+62-day,Dumfries and Galloway,2018Q1,110,93,84.5,False
+62-day,Dumfries and Galloway,2018Q2,121,104,86.0,False
+62-day,Dumfries and Galloway,2018Q3,128,111,86.7,False
+62-day,Dumfries and Galloway,2018Q4,118,104,88.1,False
+62-day,Dumfries and Galloway,2019Q1,124,105,84.7,False
+62-day,Dumfries and Galloway,2019Q2,138,123,89.1,False
+62-day,Dumfries and Galloway,2019Q3,113,98,86.7,False
+62-day,Dumfries and Galloway,2019Q4,128,111,86.7,False
+62-day,Dumfries and Galloway,2020Q1,128,113,88.3,False
+62-day,Dumfries and Galloway,2020Q2,108,82,75.9,False
+62-day,Dumfries and Galloway,2020Q3,103,81,78.6,False
+62-day,Dumfries and Galloway,2020Q4,117,90,76.9,False
+62-day,Dumfries and Galloway,2021Q1,101,76,75.2,False
+62-day,Dumfries and Galloway,2021Q2,106,83,78.3,False
+62-day,Dumfries and Galloway,2021Q3,115,88,76.5,False
+62-day,Dumfries and Galloway,2021Q4,124,97,78.2,False
+62-day,Dumfries and Galloway,2022Q1,126,102,81.0,False
+62-day,Dumfries and Galloway,2022Q2,122,92,75.4,False
+62-day,Dumfries and Galloway,2022Q3,106,88,83.0,False
+62-day,Dumfries and Galloway,2022Q4,147,113,76.9,False
+62-day,Dumfries and Galloway,2023Q1,101,77,76.2,False
+62-day,Dumfries and Galloway,2023Q2,114,91,79.8,False
+62-day,Dumfries and Galloway,2023Q3,110,85,77.3,False
+62-day,Dumfries and Galloway,2023Q4,112,85,75.9,False
+62-day,Dumfries and Galloway,2024Q1,106,84,79.2,False
+62-day,Dumfries and Galloway,2024Q2,138,106,76.8,False
+62-day,Dumfries and Galloway,2024Q3,123,90,73.2,False
+62-day,Dumfries and Galloway,2024Q4,128,99,77.3,False
+62-day,Dumfries and Galloway,2025Q1,109,84,77.1,False
+62-day,Dumfries and Galloway,2025Q2,121,92,76.0,False
+62-day,Dumfries and Galloway,2025Q3,123,93,75.6,False
+62-day,Dumfries and Galloway,2025Q4,129,99,76.7,False
+62-day,Fife,2018Q1,304,259,85.2,False
+62-day,Fife,2018Q2,273,242,88.6,False
+62-day,Fife,2018Q3,297,247,83.2,False
+62-day,Fife,2018Q4,308,275,89.3,False
+62-day,Fife,2019Q1,268,243,90.7,False
+62-day,Fife,2019Q2,276,231,83.7,False
+62-day,Fife,2019Q3,280,245,87.5,False
+62-day,Fife,2019Q4,272,231,84.9,False
+62-day,Fife,2020Q1,258,234,90.7,False
+62-day,Fife,2020Q2,286,227,79.4,False
+62-day,Fife,2020Q3,276,219,79.3,False
+62-day,Fife,2020Q4,299,241,80.6,False
+62-day,Fife,2021Q1,299,242,80.9,False
+62-day,Fife,2021Q2,276,225,81.5,False
+62-day,Fife,2021Q3,297,231,77.8,False
+62-day,Fife,2021Q4,309,250,80.9,False
+62-day,Fife,2022Q1,270,202,74.8,False
+62-day,Fife,2022Q2,267,204,76.4,False
+62-day,Fife,2022Q3,301,236,78.4,False
+62-day,Fife,2022Q4,279,211,75.6,False
+62-day,Fife,2023Q1,298,230,77.2,False
+62-day,Fife,2023Q2,292,239,81.8,False
+62-day,Fife,2023Q3,317,245,77.3,False
+62-day,Fife,2023Q4,333,247,74.2,False
+62-day,Fife,2024Q1,280,209,74.6,False
+62-day,Fife,2024Q2,277,212,76.5,False
+62-day,Fife,2024Q3,249,196,78.7,False
+62-day,Fife,2024Q4,289,217,75.1,False
+62-day,Fife,2025Q1,292,234,80.1,False
+62-day,Fife,2025Q2,282,214,75.9,False
+62-day,Fife,2025Q3,264,209,79.2,False
+62-day,Fife,2025Q4,286,221,77.3,False
+62-day,Forth Valley,2018Q1,235,208,88.5,False
+62-day,Forth Valley,2018Q2,234,202,86.3,False
+62-day,Forth Valley,2018Q3,229,195,85.2,False
+62-day,Forth Valley,2018Q4,246,223,90.7,False
+62-day,Forth Valley,2019Q1,243,209,86.0,False
+62-day,Forth Valley,2019Q2,255,231,90.6,False
+62-day,Forth Valley,2019Q3,224,195,87.1,False
+62-day,Forth Valley,2019Q4,244,221,90.6,False
+62-day,Forth Valley,2020Q1,236,205,86.9,False
+62-day,Forth Valley,2020Q2,221,174,78.7,False
+62-day,Forth Valley,2020Q3,221,170,76.9,False
+62-day,Forth Valley,2020Q4,214,169,79.0,False
+62-day,Forth Valley,2021Q1,258,205,79.5,False
+62-day,Forth Valley,2021Q2,229,182,79.5,False
+62-day,Forth Valley,2021Q3,216,168,77.8,False
+62-day,Forth Valley,2021Q4,238,185,77.7,False
+62-day,Forth Valley,2022Q1,239,185,77.4,False
+62-day,Forth Valley,2022Q2,242,190,78.5,False
+62-day,Forth Valley,2022Q3,219,167,76.3,False
+62-day,Forth Valley,2022Q4,226,181,80.1,False
+62-day,Forth Valley,2023Q1,231,178,77.1,False
+62-day,Forth Valley,2023Q2,248,192,77.4,False
+62-day,Forth Valley,2023Q3,215,170,79.1,False
+62-day,Forth Valley,2023Q4,238,180,75.6,False
+62-day,Forth Valley,2024Q1,236,179,75.8,False
+62-day,Forth Valley,2024Q2,237,191,80.6,False
+62-day,Forth Valley,2024Q3,234,179,76.5,False
+62-day,Forth Valley,2024Q4,236,175,74.2,False
+62-day,Forth Valley,2025Q1,232,176,75.9,False
+62-day,Forth Valley,2025Q2,227,178,78.4,False
+62-day,Forth Valley,2025Q3,245,189,77.1,False
+62-day,Forth Valley,2025Q4,241,183,75.9,False
+62-day,Grampian,2018Q1,425,365,85.9,False
+62-day,Grampian,2018Q2,422,370,87.7,False
+62-day,Grampian,2018Q3,408,367,90.0,False
+62-day,Grampian,2018Q4,426,375,88.0,False
+62-day,Grampian,2019Q1,433,374,86.4,False
+62-day,Grampian,2019Q2,414,370,89.4,False
+62-day,Grampian,2019Q3,432,374,86.6,False
+62-day,Grampian,2019Q4,438,379,86.5,False
+62-day,Grampian,2020Q1,406,352,86.7,False
+62-day,Grampian,2020Q2,430,355,82.6,False
+62-day,Grampian,2020Q3,459,374,81.5,False
+62-day,Grampian,2020Q4,397,318,80.1,False
+62-day,Grampian,2021Q1,445,342,76.9,False
+62-day,Grampian,2021Q2,430,347,80.7,False
+62-day,Grampian,2021Q3,403,313,77.7,False
+62-day,Grampian,2021Q4,404,321,79.5,False
+62-day,Grampian,2022Q1,394,315,79.9,False
+62-day,Grampian,2022Q2,432,332,76.9,False
+62-day,Grampian,2022Q3,438,346,79.0,False
+62-day,Grampian,2022Q4,406,331,81.5,False
+62-day,Grampian,2023Q1,405,330,81.5,False
+62-day,Grampian,2023Q2,436,328,75.2,False
+62-day,Grampian,2023Q3,444,319,71.8,False
+62-day,Grampian,2023Q4,417,329,78.9,False
+62-day,Grampian,2024Q1,414,316,76.3,False
+62-day,Grampian,2024Q2,413,316,76.5,False
+62-day,Grampian,2024Q3,389,296,76.1,False
+62-day,Grampian,2024Q4,435,334,76.8,False
+62-day,Grampian,2025Q1,435,341,78.4,False
+62-day,Grampian,2025Q2,400,316,79.0,False
+62-day,Grampian,2025Q3,439,345,78.6,False
+62-day,Grampian,2025Q4,429,334,77.9,False
+62-day,Greater Glasgow and Clyde,2018Q1,806,681,84.5,False
+62-day,Greater Glasgow and Clyde,2018Q2,833,719,86.3,False
+62-day,Greater Glasgow and Clyde,2018Q3,781,683,87.5,False
+62-day,Greater Glasgow and Clyde,2018Q4,828,744,89.9,False
+62-day,Greater Glasgow and Clyde,2019Q1,897,759,84.6,False
+62-day,Greater Glasgow and Clyde,2019Q2,835,732,87.7,False
+62-day,Greater Glasgow and Clyde,2019Q3,763,664,87.0,False
+62-day,Greater Glasgow and Clyde,2019Q4,906,766,84.5,False
+62-day,Greater Glasgow and Clyde,2020Q1,840,751,89.4,False
+62-day,Greater Glasgow and Clyde,2020Q2,835,672,80.5,False
+62-day,Greater Glasgow and Clyde,2020Q3,811,639,78.8,False
+62-day,Greater Glasgow and Clyde,2020Q4,800,622,77.8,False
+62-day,Greater Glasgow and Clyde,2021Q1,795,607,76.4,False
+62-day,Greater Glasgow and Clyde,2021Q2,823,647,78.6,False
+62-day,Greater Glasgow and Clyde,2021Q3,836,670,80.1,False
+62-day,Greater Glasgow and Clyde,2021Q4,847,663,78.3,False
+62-day,Greater Glasgow and Clyde,2022Q1,829,654,78.9,False
+62-day,Greater Glasgow and Clyde,2022Q2,862,675,78.3,False
+62-day,Greater Glasgow and Clyde,2022Q3,848,675,79.6,False
+62-day,Greater Glasgow and Clyde,2022Q4,881,669,75.9,False
+62-day,Greater Glasgow and Clyde,2023Q1,922,751,81.5,False
+62-day,Greater Glasgow and Clyde,2023Q2,907,710,78.3,False
+62-day,Greater Glasgow and Clyde,2023Q3,830,654,78.8,False
+62-day,Greater Glasgow and Clyde,2023Q4,816,611,74.9,False
+62-day,Greater Glasgow and Clyde,2024Q1,850,717,84.4,False
+62-day,Greater Glasgow and Clyde,2024Q2,828,628,75.8,False
+62-day,Greater Glasgow and Clyde,2024Q3,845,656,77.6,False
+62-day,Greater Glasgow and Clyde,2024Q4,791,607,76.7,False
+62-day,Greater Glasgow and Clyde,2025Q1,822,628,76.4,False
+62-day,Greater Glasgow and Clyde,2025Q2,847,664,78.4,False
+62-day,Greater Glasgow and Clyde,2025Q3,879,687,78.2,False
+62-day,Greater Glasgow and Clyde,2025Q4,853,643,75.4,False
+62-day,Highland,2018Q1,253,225,88.9,False
+62-day,Highland,2018Q2,221,196,88.7,False
+62-day,Highland,2018Q3,273,235,86.1,False
+62-day,Highland,2018Q4,244,213,87.3,False
+62-day,Highland,2019Q1,257,227,88.3,False
+62-day,Highland,2019Q2,248,220,88.7,False
+62-day,Highland,2019Q3,220,197,89.5,False
+62-day,Highland,2019Q4,225,200,88.9,False
+62-day,Highland,2020Q1,226,204,90.3,False
+62-day,Highland,2020Q2,264,210,79.5,False
+62-day,Highland,2020Q3,238,189,79.4,False
+62-day,Highland,2020Q4,251,195,77.7,False
+62-day,Highland,2021Q1,205,156,76.1,False
+62-day,Highland,2021Q2,249,199,79.9,False
+62-day,Highland,2021Q3,236,194,82.2,False
+62-day,Highland,2021Q4,248,203,81.9,False
+62-day,Highland,2022Q1,239,192,80.3,False
+62-day,Highland,2022Q2,272,215,79.0,False
+62-day,Highland,2022Q3,245,188,76.7,False
+62-day,Highland,2022Q4,251,193,76.9,False
+62-day,Highland,2023Q1,238,184,77.3,False
+62-day,Highland,2023Q2,242,188,77.7,False
+62-day,Highland,2023Q3,225,174,77.3,False
+62-day,Highland,2023Q4,258,208,80.6,False
+62-day,Highland,2024Q1,263,210,79.8,False
+62-day,Highland,2024Q2,233,172,73.8,False
+62-day,Highland,2024Q3,228,176,77.2,False
+62-day,Highland,2024Q4,246,194,78.9,False
+62-day,Highland,2025Q1,246,192,78.0,False
+62-day,Highland,2025Q2,248,192,77.4,False
+62-day,Highland,2025Q3,252,196,77.8,False
+62-day,Highland,2025Q4,233,177,76.0,False
+62-day,Lanarkshire,2018Q1,462,399,86.4,False
+62-day,Lanarkshire,2018Q2,517,466,90.1,False
+62-day,Lanarkshire,2018Q3,526,457,86.9,False
+62-day,Lanarkshire,2018Q4,475,407,85.7,False
+62-day,Lanarkshire,2019Q1,487,434,89.1,False
+62-day,Lanarkshire,2019Q2,516,436,84.5,False
+62-day,Lanarkshire,2019Q3,484,420,86.8,False
+62-day,Lanarkshire,2019Q4,506,431,85.2,False
+62-day,Lanarkshire,2020Q1,493,434,88.0,False
+62-day,Lanarkshire,2020Q2,529,426,80.5,False
+62-day,Lanarkshire,2020Q3,554,451,81.4,False
+62-day,Lanarkshire,2020Q4,513,404,78.8,False
+62-day,Lanarkshire,2021Q1,499,389,78.0,False
+62-day,Lanarkshire,2021Q2,495,379,76.6,False
+62-day,Lanarkshire,2021Q3,497,385,77.5,False
+62-day,Lanarkshire,2021Q4,490,382,78.0,False
+62-day,Lanarkshire,2022Q1,497,370,74.4,False
+62-day,Lanarkshire,2022Q2,475,373,78.5,False
+62-day,Lanarkshire,2022Q3,520,394,75.8,False
+62-day,Lanarkshire,2022Q4,497,376,75.7,False
+62-day,Lanarkshire,2023Q1,476,359,75.4,False
+62-day,Lanarkshire,2023Q2,494,390,78.9,False
+62-day,Lanarkshire,2023Q3,535,422,78.9,False
+62-day,Lanarkshire,2023Q4,508,408,80.3,False
+62-day,Lanarkshire,2024Q1,535,417,77.9,False
+62-day,Lanarkshire,2024Q2,525,408,77.7,False
+62-day,Lanarkshire,2024Q3,516,406,78.7,False
+62-day,Lanarkshire,2024Q4,501,379,75.6,False
+62-day,Lanarkshire,2025Q1,472,367,77.8,False
+62-day,Lanarkshire,2025Q2,479,363,75.8,False
+62-day,Lanarkshire,2025Q3,496,363,73.2,False
+62-day,Lanarkshire,2025Q4,492,375,76.2,False
+62-day,Lothian,2018Q1,670,586,87.5,False
+62-day,Lothian,2018Q2,622,555,89.2,False
+62-day,Lothian,2018Q3,666,585,87.8,False
+62-day,Lothian,2018Q4,670,603,90.0,False
+62-day,Lothian,2019Q1,630,545,86.5,False
+62-day,Lothian,2019Q2,634,544,85.8,False
+62-day,Lothian,2019Q3,675,607,89.9,False
+62-day,Lothian,2019Q4,608,571,93.9,False
+62-day,Lothian,2020Q1,671,609,90.8,False
+62-day,Lothian,2020Q2,677,528,78.0,False
+62-day,Lothian,2020Q3,692,533,77.0,False
+62-day,Lothian,2020Q4,674,562,83.4,False
+62-day,Lothian,2021Q1,698,553,79.2,False
+62-day,Lothian,2021Q2,696,521,74.9,False
+62-day,Lothian,2021Q3,671,549,81.8,False
+62-day,Lothian,2021Q4,683,552,80.8,False
+62-day,Lothian,2022Q1,682,556,81.5,False
+62-day,Lothian,2022Q2,711,576,81.0,False
+62-day,Lothian,2022Q3,655,514,78.5,False
+62-day,Lothian,2022Q4,653,506,77.5,False
+62-day,Lothian,2023Q1,704,564,80.1,False
+62-day,Lothian,2023Q2,715,565,79.0,False
+62-day,Lothian,2023Q3,698,559,80.1,False
+62-day,Lothian,2023Q4,715,570,79.7,False
+62-day,Lothian,2024Q1,654,501,76.6,False
+62-day,Lothian,2024Q2,627,490,78.1,False
+62-day,Lothian,2024Q3,703,520,74.0,False
+62-day,Lothian,2024Q4,640,462,72.2,False
+62-day,Lothian,2025Q1,685,516,75.3,False
+62-day,Lothian,2025Q2,598,462,77.3,False
+62-day,Lothian,2025Q3,679,520,76.6,False
+62-day,Lothian,2025Q4,733,565,77.1,False
+62-day,Orkney,2018Q1,14,14,100.0,True
+62-day,Orkney,2018Q2,12,12,100.0,True
+62-day,Orkney,2018Q3,15,14,93.3,False
+62-day,Orkney,2018Q4,13,13,100.0,True
+62-day,Orkney,2019Q1,19,18,94.7,False
+62-day,Orkney,2019Q2,14,13,92.9,False
+62-day,Orkney,2019Q3,13,12,92.3,False
+62-day,Orkney,2019Q4,14,14,100.0,True
+62-day,Orkney,2020Q1,19,18,94.7,False
+62-day,Orkney,2020Q2,14,13,92.9,False
+62-day,Orkney,2020Q3,11,11,100.0,True
+62-day,Orkney,2020Q4,12,11,91.7,False
+62-day,Orkney,2021Q1,14,12,85.7,False
+62-day,Orkney,2021Q2,13,11,84.6,False
+62-day,Orkney,2021Q3,17,17,100.0,True
+62-day,Orkney,2021Q4,16,14,87.5,False
+62-day,Orkney,2022Q1,15,15,100.0,True
+62-day,Orkney,2022Q2,14,12,85.7,False
+62-day,Orkney,2022Q3,16,15,93.8,False
+62-day,Orkney,2022Q4,15,13,86.7,False
+62-day,Orkney,2023Q1,19,17,89.5,False
+62-day,Orkney,2023Q2,14,13,92.9,False
+62-day,Orkney,2023Q3,18,14,77.8,False
+62-day,Orkney,2023Q4,16,13,81.2,False
+62-day,Orkney,2024Q1,18,16,88.9,False
+62-day,Orkney,2024Q2,17,15,88.2,False
+62-day,Orkney,2024Q3,20,17,85.0,False
+62-day,Orkney,2024Q4,13,11,84.6,False
+62-day,Orkney,2025Q1,13,12,92.3,False
+62-day,Orkney,2025Q2,13,11,84.6,False
+62-day,Orkney,2025Q3,12,11,91.7,False
+62-day,Orkney,2025Q4,14,12,85.7,False
+62-day,Shetland,2018Q1,15,14,93.3,False
+62-day,Shetland,2018Q2,14,14,100.0,True
+62-day,Shetland,2018Q3,15,15,100.0,True
+62-day,Shetland,2018Q4,16,16,100.0,True
+62-day,Shetland,2019Q1,16,15,93.8,False
+62-day,Shetland,2019Q2,15,14,93.3,False
+62-day,Shetland,2019Q3,13,13,100.0,True
+62-day,Shetland,2019Q4,12,12,100.0,True
+62-day,Shetland,2020Q1,14,13,92.9,False
+62-day,Shetland,2020Q2,12,12,100.0,True
+62-day,Shetland,2020Q3,10,10,100.0,True
+62-day,Shetland,2020Q4,14,13,92.9,False
+62-day,Shetland,2021Q1,16,14,87.5,False
+62-day,Shetland,2021Q2,12,12,100.0,True
+62-day,Shetland,2021Q3,13,12,92.3,False
+62-day,Shetland,2021Q4,11,10,90.9,False
+62-day,Shetland,2022Q1,17,16,94.1,False
+62-day,Shetland,2022Q2,16,15,93.8,False
+62-day,Shetland,2022Q3,15,14,93.3,False
+62-day,Shetland,2022Q4,21,17,81.0,False
+62-day,Shetland,2023Q1,13,13,100.0,True
+62-day,Shetland,2023Q2,16,15,93.8,False
+62-day,Shetland,2023Q3,14,12,85.7,False
+62-day,Shetland,2023Q4,18,16,88.9,False
+62-day,Shetland,2024Q1,16,15,93.8,False
+62-day,Shetland,2024Q2,22,19,86.4,False
+62-day,Shetland,2024Q3,18,17,94.4,False
+62-day,Shetland,2024Q4,16,13,81.2,False
+62-day,Shetland,2025Q1,13,13,100.0,True
+62-day,Shetland,2025Q2,17,15,88.2,False
+62-day,Shetland,2025Q3,12,11,91.7,False
+62-day,Shetland,2025Q4,17,13,76.5,False
+62-day,Tayside,2018Q1,315,271,86.0,False
+62-day,Tayside,2018Q2,340,296,87.1,False
+62-day,Tayside,2018Q3,325,283,87.1,False
+62-day,Tayside,2018Q4,346,298,86.1,False
+62-day,Tayside,2019Q1,283,243,85.9,False
+62-day,Tayside,2019Q2,340,303,89.1,False
+62-day,Tayside,2019Q3,351,296,84.3,False
+62-day,Tayside,2019Q4,299,264,88.3,False
+62-day,Tayside,2020Q1,340,296,87.1,False
+62-day,Tayside,2020Q2,289,232,80.3,False
+62-day,Tayside,2020Q3,342,270,78.9,False
+62-day,Tayside,2020Q4,307,256,83.4,False
+62-day,Tayside,2021Q1,345,267,77.4,False
+62-day,Tayside,2021Q2,288,235,81.6,False
+62-day,Tayside,2021Q3,354,279,78.8,False
+62-day,Tayside,2021Q4,319,252,79.0,False
+62-day,Tayside,2022Q1,326,252,77.3,False
+62-day,Tayside,2022Q2,305,229,75.1,False
+62-day,Tayside,2022Q3,323,259,80.2,False
+62-day,Tayside,2022Q4,341,267,78.3,False
+62-day,Tayside,2023Q1,344,277,80.5,False
+62-day,Tayside,2023Q2,360,264,73.3,False
+62-day,Tayside,2023Q3,352,271,77.0,False
+62-day,Tayside,2023Q4,337,270,80.1,False
+62-day,Tayside,2024Q1,345,271,78.6,False
+62-day,Tayside,2024Q2,303,241,79.5,False
+62-day,Tayside,2024Q3,372,282,75.8,False
+62-day,Tayside,2024Q4,377,288,76.4,False
+62-day,Tayside,2025Q1,337,270,80.1,False
+62-day,Tayside,2025Q2,348,261,75.0,False
+62-day,Tayside,2025Q3,327,251,76.8,False
+62-day,Tayside,2025Q4,338,266,78.7,False
+62-day,Western Isles,2018Q1,26,25,96.2,True
+62-day,Western Isles,2018Q2,16,16,100.0,True
+62-day,Western Isles,2018Q3,21,21,100.0,True
+62-day,Western Isles,2018Q4,20,19,95.0,True
+62-day,Western Isles,2019Q1,23,21,91.3,False
+62-day,Western Isles,2019Q2,18,16,88.9,False
+62-day,Western Isles,2019Q3,21,19,90.5,False
+62-day,Western Isles,2019Q4,25,24,96.0,True
+62-day,Western Isles,2020Q1,25,22,88.0,False
+62-day,Western Isles,2020Q2,21,19,90.5,False
+62-day,Western Isles,2020Q3,25,20,80.0,False
+62-day,Western Isles,2020Q4,21,19,90.5,False
+62-day,Western Isles,2021Q1,20,16,80.0,False
+62-day,Western Isles,2021Q2,21,19,90.5,False
+62-day,Western Isles,2021Q3,20,17,85.0,False
+62-day,Western Isles,2021Q4,20,16,80.0,False
+62-day,Western Isles,2022Q1,23,18,78.3,False
+62-day,Western Isles,2022Q2,23,17,73.9,False
+62-day,Western Isles,2022Q3,17,15,88.2,False
+62-day,Western Isles,2022Q4,25,19,76.0,False
+62-day,Western Isles,2023Q1,25,21,84.0,False
+62-day,Western Isles,2023Q2,22,18,81.8,False
+62-day,Western Isles,2023Q3,17,15,88.2,False
+62-day,Western Isles,2023Q4,29,24,82.8,False
+62-day,Western Isles,2024Q1,25,20,80.0,False
+62-day,Western Isles,2024Q2,21,19,90.5,False
+62-day,Western Isles,2024Q3,21,17,81.0,False
+62-day,Western Isles,2024Q4,23,19,82.6,False
+62-day,Western Isles,2025Q1,21,16,76.2,False
+62-day,Western Isles,2025Q2,17,14,82.4,False
+62-day,Western Isles,2025Q3,16,13,81.2,False
+62-day,Western Isles,2025Q4,25,22,88.0,False

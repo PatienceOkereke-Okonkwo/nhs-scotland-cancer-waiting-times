@@ -1,0 +1,21 @@
+Standard,CancerType,Eligible,WithinTarget,PctWithinTarget,MetTarget
+31-day,Breast,18919,18023,95.3,True
+31-day,Cervical,18734,17863,95.4,True
+31-day,Colorectal,18967,18084,95.3,True
+31-day,Head and Neck,18932,18013,95.1,True
+31-day,Lung,19071,18217,95.5,True
+31-day,Lymphoma,19045,18140,95.2,True
+31-day,Melanoma,18724,17803,95.1,True
+31-day,Ovarian,18833,17984,95.5,True
+31-day,Upper GI,18874,17944,95.1,True
+31-day,Urological,18747,17863,95.3,True
+62-day,Breast,13027,10599,81.4,False
+62-day,Cervical,12836,10453,81.4,False
+62-day,Colorectal,13274,10290,77.5,False
+62-day,Head and Neck,13012,10613,81.6,False
+62-day,Lung,13071,10659,81.5,False
+62-day,Lymphoma,13174,10756,81.6,False
+62-day,Melanoma,12955,10610,81.9,False
+62-day,Ovarian,12967,10610,81.8,False
+62-day,Upper GI,13132,10743,81.8,False
+62-day,Urological,12979,10087,77.7,False

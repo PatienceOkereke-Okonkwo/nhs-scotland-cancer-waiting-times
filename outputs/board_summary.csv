@@ -1,0 +1,29 @@
+Standard,Board,Eligible,WithinTarget,PctWithinTarget,MetTarget
+31-day,Ayrshire and Arran,13430,12851,95.7,True
+31-day,Borders,4218,3999,94.8,False
+31-day,Dumfries and Galloway,5672,5376,94.8,False
+31-day,Fife,13246,12577,94.9,False
+31-day,Forth Valley,10887,10324,94.8,False
+31-day,Grampian,19391,18509,95.5,True
+31-day,Greater Glasgow and Clyde,38708,36992,95.6,True
+31-day,Highland,11222,10685,95.2,True
+31-day,Lanarkshire,23077,21859,94.7,False
+31-day,Lothian,30881,29423,95.3,True
+31-day,Orkney,781,781,100.0,True
+31-day,Shetland,787,786,99.9,True
+31-day,Tayside,15369,14604,95.0,True
+31-day,Western Isles,1177,1168,99.2,True
+62-day,Ayrshire and Arran,9253,7488,80.9,False
+62-day,Borders,2796,2252,80.5,False
+62-day,Dumfries and Galloway,3797,3039,80.0,False
+62-day,Fife,9154,7368,80.5,False
+62-day,Forth Valley,7489,6035,80.6,False
+62-day,Grampian,13498,10924,80.9,False
+62-day,Greater Glasgow and Clyde,26846,21648,80.6,False
+62-day,Highland,7777,6314,81.2,False
+62-day,Lanarkshire,16061,12870,80.1,False
+62-day,Lothian,21489,17449,81.2,False
+62-day,Orkney,477,434,91.0,False
+62-day,Shetland,479,443,92.5,False
+62-day,Tayside,10618,8560,80.6,False
+62-day,Western Isles,693,596,86.0,False
